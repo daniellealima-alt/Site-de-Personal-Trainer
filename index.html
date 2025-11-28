@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de Personal - Marcelo</title>
+    <style>
+        .card{
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    width: 300px;
+    padding: 10px;
+    text-align: center;
+    position:center;
+}
+.card img{
+    width: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+body{
+    background-image: url("fundo1.jpg");
+}
+h1{
+    color:white;
+    text-align: center;
+    font-size:40px;
+}
+p{
+    color:white;
+}
+.galeria{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+    gap:10px;
+}
+.cover-image {
+    width: 80%;
+    background-repeat: no-repeat;
+    margin-left: 200px;
+}
+h2{
+    color:white;  
+    text-align: center;
+}
+.planos{
+    background-image: url("fundo3.jpg");
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display:flex;
+    gap:300px;
+    margin-left:400px;
+    margin-right: 550px;
+    ;
+}
+button{
+    background-color: #dbd81b;
+    border: none;
+    color: rgb(0, 0, 0);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+h3, h4{
+    color:white;
+    text-align: center;
+}
+.oferta{
+    position:absolute;
+    background-color: #dbd81b;
+    color:black;
+    padding: 4px 8px;
+    border-radius:5px;
+}
+div.cabeçalho{
+    width: 100%;
+    background-color: #dbd81b;
+    border-radius: 2px;
+}
+.depoimentos{
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    width: 60%;
+    padding: 10px;
+    text-align: center;
+    position:center;
+    margin-left: 350px;
+    margin-right: 200px;
+    
+}
+    </style>
+</head>
+<body>
+    <img src="fundo2.png" class="cover-image">
+    <br>
+    <h1>Evoluções</h1>
+    <div class="galeria">
+        <div class="card">
+            <img src="evolucao3.webp" width="300px">
+            <p>Dona Lúcia - 75 anos</p>
+        </div>
+        <div class="card">
+            <img src="evolucao4.png" width="300px">
+            <p>Matheus - 22 anos</p>
+        </div>
+        <div class="card">
+            <img src="evolucao1.jpg" width="300px">
+            <p>Marcela - 35 anos</p>
+        </div>
+        <div class="card">
+            <img src="evolucao2.jpg" width="300px">
+            <p>Rogério - 41 anos</p>
+        </div>
+    </div><br><br>
+    <div class="depoimentos">
+        <h2>Depoimentos de nossos alunos</h2>
+        <p>"Eu nunca pensei que fosse possível emagrecer de forma tão saudável e eficiente, mas com o apoio do meu personal e da academia, tudo mudou! A metodologia personalizada que meu treinador montou para mim foi fundamental para que eu conseguisse alcançar meus objetivos. Ele me desafiou, me motivou e, acima de tudo, me ajudou a entender meu corpo e minhas necessidades. Hoje, vejo meu corpo de uma maneira totalmente diferente e me sinto muito mais saudável e confiante!"<strong>- Rogério</strong></p>
+        <br>
+        <p>"Nunca imaginei que seria capaz de emagrecer e manter os resultados, mas com o auxílio do personal trainer e da estrutura da academia, consegui! O personal é  atencioso, está sempre me motivando a superar meus limites e faz com que cada treino seja um desafio positivo. Depois de um tempo, percebi que emagrecer não é só sobre perder peso, mas também sobre ganhar saúde e confiança. Sou muito grato pelo suporte de toda a equipe!"<strong>- Matheus</strong></p>
+        <br>
+        <p>"Quando comecei meu processo de emagrecimento, eu estava perdida. Mas, ao entrar na academia e ter o acompanhamento do meu personal, o Marcelo, minha vida mudou completamente! O personal trainer me ensinou a fazer os exercícios corretamente, com foco no meu objetivo de perder peso, e sempre me deu aquele empurrãozinho quando eu pensava em desistir. Hoje, me sinto mais forte, mais disposta e com muito mais autoestima. Sem dúvida, recomendo a todos que buscam resultados reais!" <strong>- Marcela</strong></p>
+        <br>
+        <audio src="depoimento.wav" controls></audio><p><strong>- Dona Lúcia</strong></p>
+    </div>
+    <img src="fundo4.png" class="cover-image">
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <h1>Conheça os melhores Planos para você!!</h1>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <fieldset class="planos">
+        <div class="card">
+            <div class="oferta">Não Perca! Por apenas R$100 mensais</div><br>
+            <h3>Consultoria Online</h3>
+            <h4>São treinos enviados pelo WhatsApp, dicas personalizadas, ajustes semanais e acompanhamento direto com o personal.Por apenas R$100.00/mes</h4>
+            <a href="https://www.whatsapp.com/"><button>Comece agora!!</button></a>
+        </div>
+        <div class="card"> 
+            <div class="oferta">Não Perca! Por apenas R$50 diária</div><br>
+            <h3>Consultoria Presencial</h3>
+            <h4>São treinos presenciais, acompanhamento direto com o personal, mais plano alimentar básico, suporte e dicas.Por apenas R$50.00/dia</h4>
+            <a href="https://www.whatsapp.com/"><button>Comece agora!!</button></a>
+        </div>
+    </fieldset>
+    <div class="cabeçalho">
+        <br>
+    </div>
+</body>
+</html>
